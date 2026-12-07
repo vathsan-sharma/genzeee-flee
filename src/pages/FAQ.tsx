@@ -49,7 +49,7 @@ export function FAQ() {
       <section className="mx-auto grid max-w-7xl gap-14 px-6 py-20 lg:grid-cols-12 lg:gap-20 lg:px-10 lg:py-28">
         <div className="lg:col-span-5">
           <p className="max-w-sm leading-relaxed text-mist">
-            The questions we hear most. For anything else, our concierge is available around the clock.
+            The questions we hear most. For anything else, our concierge is available Monday to Friday, 9:00 AM to 5:00 PM.
           </p>
           <button type="button" onClick={() => openQuote()} className="btn-gold mt-10">
             Request a Quote

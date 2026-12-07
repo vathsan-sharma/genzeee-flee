@@ -19,8 +19,9 @@ const serviceLinks = [
 ]
 
 const socials = [
-  { href: 'https://www.instagram.com/', label: 'Instagram' },
-  { href: 'https://www.facebook.com/', label: 'Facebook' },
+  { href: CONTACT.instagramUrl, label: 'Instagram' },
+  { href: CONTACT.facebookUrl, label: 'Facebook' },
+  { href: CONTACT.linkedinUrl, label: 'LinkedIn' },
 ]
 
 const legal = ['Privacy Policy', 'Terms & Conditions', 'Rental Agreement', 'Insurance Requirements', 'Refund Policy'] as const
@@ -90,9 +91,9 @@ export function Footer() {
         </FooterColumn>
 
         <FooterColumn title="Hours">
-          <li>Monday – Sunday</li>
-          <li>24 Hours</li>
-          <li>By Appointment</li>
+          <li>Monday – Friday</li>
+          <li>9:00 AM – 5:00 PM</li>
+          <li>By Appointment Only</li>
         </FooterColumn>
       </div>
 
@@ -131,6 +132,13 @@ function SocialIcon({ name }: { name: string }) {
         <rect x="3" y="3" width="18" height="18" rx="5" />
         <circle cx="12" cy="12" r="4" />
         <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none" />
+      </svg>
+    )
+  }
+  if (name === 'LinkedIn') {
+    return (
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h3.96V21H3V9.75zM9.24 9.75h3.8v1.54h.05c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.78 2.65 4.78 6.1V21h-3.96v-4.93c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21H9.24V9.75z" />
       </svg>
     )
   }

@@ -5,7 +5,7 @@ import { TextReveal } from './TextReveal'
 
 const trust = [
   { icon: Clock, label: 'Quote in 1 hour' },
-  { icon: Headset, label: '24/7 concierge' },
+  { icon: Headset, label: 'Weekday concierge' },
   { icon: ShieldCheck, label: 'Fully insured' },
 ]
 

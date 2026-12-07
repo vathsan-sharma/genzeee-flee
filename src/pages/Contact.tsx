@@ -50,8 +50,8 @@ export function Contact() {
                 <Clock size={18} strokeWidth={1.5} className="mt-0.5 shrink-0 text-gold" />
                 <div>
                   <p className="text-mist">Operating hours</p>
-                  <p className="mt-1 text-base">Monday – Sunday</p>
-                  <p className="text-mist">24 hours · By appointment</p>
+                  <p className="mt-1 text-base">Monday – Friday · 9:00 AM – 5:00 PM</p>
+                  <p className="text-mist">By appointment only</p>
                 </div>
               </li>
               <li className="flex gap-4">

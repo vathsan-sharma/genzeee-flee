@@ -177,9 +177,12 @@ export const CONTACT = {
   phoneDisplay: '416-677-0606',
   phoneHref: 'tel:+14166770606',
   whatsappNumber: '14166770606',
-  email: 'contact@genzee.ca',
+  email: 'info.genzeefleet@gmail.com',
   address: '10 Thornmount Dr, Scarborough, ON M1B 3J4',
-  hours: 'Monday – Sunday · 24 Hours · By Appointment',
+  hours: 'Monday – Friday · 9:00 AM – 5:00 PM · By Appointment Only',
+  instagramUrl: 'https://www.instagram.com/info.genzeefleet',
+  facebookUrl: 'https://www.facebook.com/share/1Kgm8AXRNg/',
+  linkedinUrl: 'https://www.linkedin.com/company/144202393',
 }
 
 export const inclusions = [

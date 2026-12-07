@@ -6,7 +6,7 @@ import { InquiryForm } from '../components/InquiryForm'
 import { DirectContact } from '../components/DirectContact'
 import { TextReveal } from '../components/TextReveal'
 import { Hero } from '../components/Hero'
-import { CONTACT, categories, findVehicle, formatPrice, type VehicleCategory } from '../data/fleet'
+import { CONTACT, categories, findVehicle, type VehicleCategory } from '../data/fleet'
 import { useModals } from '../context/ModalContext'
 import { useDocumentTitle } from '../lib/useDocumentTitle'
 import { useScrollReveal } from '../lib/useScrollReveal'
@@ -19,7 +19,7 @@ const reasons = [
   { icon: ShieldCheck, title: 'Transparent Quotes', body: 'A fixed quotation before you commit, with no hidden charges.' },
   { icon: Route, title: 'Flexible Bookings', body: 'Hourly, daily, weekly or monthly, changed as your plans change.' },
   { icon: Sparkles, title: 'Well Maintained', body: 'Every vehicle inspected, sanitised and serviced on schedule.' },
-  { icon: Headset, title: '24/7 Support', body: 'A concierge reachable any hour, including airport arrivals.' },
+  { icon: Headset, title: 'Weekday Support', body: 'A concierge available Monday to Friday, 9:00 AM to 5:00 PM, with appointments.' },
 ]
 
 const steps = [
@@ -87,7 +87,6 @@ export function Home() {
                 <span className="rounded-full bg-gold px-3 py-1 text-[0.72rem] font-semibold uppercase tracking-[0.14em] text-ink">Popular</span>
                 <h3 className="mt-4 text-2xl">{heroCar.make} {heroCar.model}</h3>
                 <p className="mt-2 text-sm text-mist">{heroCar.seats} seats · {heroCar.transmission}</p>
-                <p className="mt-1 text-sm text-gold">Price {formatPrice(heroCar)}</p>
               </div>
               <span className="whitespace-nowrap text-sm font-medium text-gold">Inquire for rates →</span>
             </div>
@@ -100,7 +99,6 @@ export function Home() {
                 <div className="min-w-0">
                   <h3 className="truncate text-base">{vehicle.make} {vehicle.model}</h3>
                   <p className="mt-1 text-xs text-mist">{vehicle.seats} seats · {vehicle.transmission}</p>
-                  <p className="mt-1 text-xs text-gold">Price {formatPrice(vehicle)}</p>
                   <span className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-gold">
                     Inquire <ArrowRight size={14} strokeWidth={1.5} />
                   </span>
@@ -263,7 +261,7 @@ export function Home() {
         </div>
 
         <div className="mx-auto mt-16 grid max-w-7xl gap-px overflow-hidden rounded-2xl border border-line bg-line px-6 sm:grid-cols-3 lg:px-10">
-          <SupportItem icon={Headset} title="24/7 Customer Support" body="Concierge on call around the clock." />
+          <SupportItem icon={Headset} title="Customer Support" body="Concierge available Monday to Friday, 9:00 AM to 5:00 PM." />
           <SupportItem icon={Mail} title="Email Us" body={CONTACT.email} href={`mailto:${CONTACT.email}`} />
           <SupportItem icon={Phone} title="Call Us" body={CONTACT.phoneDisplay} href={CONTACT.phoneHref} />
         </div>

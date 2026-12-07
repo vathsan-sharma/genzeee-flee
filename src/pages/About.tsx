@@ -25,7 +25,6 @@ const protocols = [
 const footprint = [
   { place: 'Greater Toronto Area', note: 'Core service area, including both airports.' },
   { place: 'Ontario', note: 'Province-wide transfers by arrangement.' },
-  { place: 'Vancouver & Calgary', note: 'Reach through trusted partner operators.' },
 ]
 
 export function About() {
